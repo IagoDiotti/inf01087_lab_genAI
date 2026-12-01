@@ -1,7 +1,7 @@
 ### Ferramenta: Gemini hydrogen
 ### data: 01/12/2026
 ### versão gemini plus
-
+### link da conversa: https://share.gemini.google/qMRVqjwwAI3J
 
 # 1:
 
